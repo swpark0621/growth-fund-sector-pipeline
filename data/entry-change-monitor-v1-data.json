@@ -1,18 +1,18 @@
 {
   "meta": {
     "title": "Entry Change Monitor v1",
-    "runDate": "2026-12-27T15:02:12",
+    "runDate": "2026-12-27T19:32:01",
     "startDate": "2026-06-10",
     "startLabel": "저번주 수요일 이후",
     "source": "git history of v6, v7, v10 dashboard data",
-    "snapshotCount": 224,
+    "snapshotCount": 225,
     "trackedVersions": [
       "v6",
       "v7",
       "v10"
     ],
     "entryTickerCount": 28,
-    "latestV10Snapshot": "V10 · 2026-12-24 · b8ee1f5"
+    "latestV10Snapshot": "V10 · 2026-12-24 · b358de8"
   },
   "summary": {
     "byStatus": {
@@ -1590,11 +1590,18 @@
         "latestDate": "2026-12-24",
         "commit": "b8ee1f5",
         "entryOk": 0
+      },
+      {
+        "version": "v10",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "latestDate": "2026-12-24",
+        "commit": "b358de8",
+        "entryOk": 0
       }
     ]
   },
   "feedback": {
-    "latestV10Label": "V10 · 2026-12-24 · b8ee1f5",
+    "latestV10Label": "V10 · 2026-12-24 · b358de8",
     "latestDate": "2026-12-24",
     "entryCount": 0,
     "averageReturns": {
@@ -1658,7 +1665,7 @@
             "flags": [
               "소프트 탈락"
             ],
-            "assessment": "완전 배제가 아니라 재진입 대기 | AVOID_NOW -> WAIT_TRIGGER | 체질 REVIEW 53점 | 평단 NO_DATA 0점 | MA20 상회, RSI 48, 60일 고점 대비 -24.1%"
+            "assessment": "완전 배제가 아니라 재진입 대기 | 체질 REVIEW 53점 | 평단 NO_DATA 0점 | MA20 상회, RSI 48, 60일 고점 대비 -24.1%"
           },
           {
             "ticker": "079940",
@@ -1677,7 +1684,7 @@
             "flags": [
               "소프트 탈락"
             ],
-            "assessment": "완전 배제가 아니라 재진입 대기 | AVOID_NOW -> WAIT_TRIGGER | 체질 PASS 85점 | 평단 NO_DATA 0점 | MA20 상회, RSI 50, 60일 고점 대비 -6.4%"
+            "assessment": "완전 배제가 아니라 재진입 대기 | 체질 PASS 85점 | 평단 NO_DATA 0점 | MA20 상회, RSI 50, 60일 고점 대비 -6.4%"
           },
           {
             "ticker": "010120",
@@ -1696,7 +1703,7 @@
             "flags": [
               "소프트 탈락"
             ],
-            "assessment": "완전 배제가 아니라 재진입 대기 | AVOID_NOW -> WAIT_TRIGGER | 체질 REVIEW 53점 | 평단 NO_DATA 0점 | MA20 상회, RSI 44.7, 60일 고점 대비 -32%"
+            "assessment": "완전 배제가 아니라 재진입 대기 | 체질 REVIEW 53점 | 평단 NO_DATA 0점 | MA20 상회, RSI 44.7, 60일 고점 대비 -32%"
           },
           {
             "ticker": "047810",
@@ -1715,7 +1722,7 @@
             "flags": [
               "소프트 탈락"
             ],
-            "assessment": "완전 배제가 아니라 재진입 대기 | AVOID_NOW -> WAIT_TRIGGER | 체질 REVIEW 59점 | 평단 NO_DATA 0점 | MA20 상회, RSI 46.6, 60일 고점 대비 -19.4%"
+            "assessment": "완전 배제가 아니라 재진입 대기 | 체질 REVIEW 59점 | 평단 NO_DATA 0점 | MA20 상회, RSI 46.6, 60일 고점 대비 -19.4%"
           },
           {
             "ticker": "103590",
@@ -1760,7 +1767,7 @@
             "flags": [
               "하드 탈락"
             ],
-            "assessment": "신규 진입 금지/축소 우선 | AVOID_NOW -> WAIT_TRIGGER | 체질 BLOCK 38점 | 평단 NO_DATA 0점 | MA20 상회, RSI 50.6, 60일 고점 대비 -21.4%"
+            "assessment": "신규 진입 금지/축소 우선 | 체질 BLOCK 38점 | 평단 NO_DATA 0점 | MA20 상회, RSI 50.6, 60일 고점 대비 -21.4%"
           },
           {
             "ticker": "079550",
@@ -5036,6 +5043,20 @@
       "label": "V10 · 2026-12-24 · b8ee1f5",
       "order": 223,
       "entryCount": 0
+    },
+    {
+      "id": "v10-b358de8",
+      "version": "v10",
+      "file": "data/v10-execution-dashboard-data.json",
+      "commit": "b358de8dcb8b9713bdad68b0e2c7ae78d882e243",
+      "shortHash": "b358de8",
+      "commitDate": "2026-12-27T19:32:01+09:00",
+      "subject": "Scheduled v10 refresh 20261227-193002",
+      "runDate": "2026-12-27",
+      "latestDate": "2026-12-24",
+      "label": "V10 · 2026-12-24 · b358de8",
+      "order": 224,
+      "entryCount": 0
     }
   ],
   "records": [
@@ -5046,12 +5067,12 @@
       "status": "ENTRY_LOST_SOFT",
       "statusLabel": "소프트 탈락",
       "action": "신규 매수 중단. MA20/5일선 회복 트리거까지 대기",
-      "reason": "완전 배제가 아니라 재진입 대기 | AVOID_NOW -> WAIT_TRIGGER | 체질 REVIEW 53점 | 평단 NO_DATA 0점 | MA20 상회, RSI 48, 60일 고점 대비 -24.1%",
+      "reason": "완전 배제가 아니라 재진입 대기 | 체질 REVIEW 53점 | 평단 NO_DATA 0점 | MA20 상회, RSI 48, 60일 고점 대비 -24.1%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "WAIT_TRIGGER",
         "baseDecision": "WAIT_TRIGGER",
@@ -5138,41 +5159,41 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
-        "decision": "AVOID_NOW",
-        "baseDecision": "AVOID_NOW",
-        "totalScore": 61,
-        "v10cScore": 61,
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
+        "decision": "WAIT_TRIGGER",
+        "baseDecision": "WAIT_TRIGGER",
+        "totalScore": 68,
+        "v10cScore": 68,
         "holderCostScore": 0,
-        "close": 2200000,
+        "close": 2193000,
         "entryRank": null,
         "returns": {
-          "d5": 3.7736,
-          "d20": 33.2526,
-          "d60": -24.6059
+          "d5": -0.8141,
+          "d20": 36.2112,
+          "d60": -22.2065
         },
         "technicals": {
-          "ma5": 2135000,
-          "ma20": 2019850,
-          "ma60": 2068433.33,
-          "ma120": 2452633.33,
-          "rsi14": 62.54,
-          "high60": 3009000,
+          "ma5": 2202400,
+          "ma20": 2133550,
+          "ma60": 2025066.67,
+          "ma120": 2413291.67,
+          "rsi14": 48.03,
+          "high60": 2888000,
           "low60": 1489000,
-          "drawdown60Pct": -26.886,
-          "reboundFromLow60Pct": 47.7502,
+          "drawdown60Pct": -24.0651,
+          "reboundFromLow60Pct": 47.2801,
           "aboveMa20": true,
           "aboveMa60": true,
-          "ma20SlopePct": 5.7126
+          "ma20SlopePct": 7.0844
         },
-        "technicalMemo": "MA20 상회, RSI 62.5, 60일 고점 대비 -26.9%",
-        "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 2,019,850원 회복과 RSI 35 이상 필요",
-        "invalidation": "추세 훼손 지속",
-        "target": "반등 확인 전 목표가 산정 보류",
+        "technicalMemo": "MA20 상회, RSI 48, 60일 고점 대비 -24.1%",
+        "entryAction": "체질 검증 대기",
+        "entryTrigger": "체질 점수 53점 REVIEW. 가격 기반 장기 추세 기준선 이후 우상향 검증 필요",
+        "invalidation": "장기 기준선 미통과 상태에서 MA20 2,133,550원 재이탈 또는 60일 저점 1,489,000원 이탈",
+        "target": "기술 반등은 가능하나 장기 보유 전환은 체질 점수 65점 이상 필요",
         "riskNotes": [],
         "valuationBlock": false,
         "structural": {
@@ -5196,32 +5217,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 1980000
-          },
-          {
-            "label": "추가",
-            "kind": "add",
-            "price": 2019850
+            "price": 1973700
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 2068000
+            "price": 2122882
+          },
+          {
+            "label": "추가",
+            "kind": "add",
+            "price": 2133550
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 2200000
+            "price": 2193000
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 2376000
+            "price": 2368440
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 2530000
+            "price": 2521950
           }
         ]
       },
@@ -5541,9 +5562,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "WAIT_TRIGGER",
           "baseDecision": "WAIT_TRIGGER",
@@ -8989,6 +9010,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "WAIT_TRIGGER",
+          "to": "WAIT_TRIGGER",
+          "change": "WATCH",
+          "close": 2193000,
+          "totalScore": 68,
+          "v10cScore": 68,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 11,
@@ -9004,12 +9040,12 @@
       "status": "ENTRY_LOST_SOFT",
       "statusLabel": "소프트 탈락",
       "action": "신규 매수 중단. MA20/5일선 회복 트리거까지 대기",
-      "reason": "완전 배제가 아니라 재진입 대기 | AVOID_NOW -> WAIT_TRIGGER | 체질 PASS 85점 | 평단 NO_DATA 0점 | MA20 상회, RSI 50, 60일 고점 대비 -6.4%",
+      "reason": "완전 배제가 아니라 재진입 대기 | 체질 PASS 85점 | 평단 NO_DATA 0점 | MA20 상회, RSI 50, 60일 고점 대비 -6.4%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "WAIT_TRIGGER",
         "baseDecision": "WAIT_TRIGGER",
@@ -9096,41 +9132,41 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
-        "decision": "AVOID_NOW",
-        "baseDecision": "AVOID_NOW",
-        "totalScore": 57,
-        "v10cScore": 57,
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
+        "decision": "WAIT_TRIGGER",
+        "baseDecision": "WAIT_TRIGGER",
+        "totalScore": 67,
+        "v10cScore": 67,
         "holderCostScore": 0,
-        "close": 48550,
+        "close": 49150,
         "entryRank": null,
         "returns": {
-          "d5": -1.82,
-          "d20": -0.308,
-          "d60": 17.8398
+          "d5": 0.5112,
+          "d20": 2.3958,
+          "d60": 22.7216
         },
         "technicals": {
-          "ma5": 48920,
-          "ma20": 48870,
-          "ma60": 45562.5,
-          "ma120": 43312.92,
-          "rsi14": 57.38,
+          "ma5": 48780,
+          "ma20": 48972.5,
+          "ma60": 46120.83,
+          "ma120": 43944.58,
+          "rsi14": 50,
           "high60": 52500,
           "low60": 36600,
-          "drawdown60Pct": -7.5238,
-          "reboundFromLow60Pct": 32.6503,
-          "aboveMa20": false,
+          "drawdown60Pct": -6.381,
+          "reboundFromLow60Pct": 34.2896,
+          "aboveMa20": true,
           "aboveMa60": true,
-          "ma20SlopePct": 0.0358
+          "ma20SlopePct": 0.1944
         },
-        "technicalMemo": "MA20 하회, RSI 57.4, 60일 고점 대비 -7.5%",
-        "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 48,870원 회복과 RSI 35 이상 필요",
-        "invalidation": "추세 훼손 지속",
-        "target": "반등 확인 전 목표가 산정 보류",
+        "technicalMemo": "MA20 상회, RSI 50, 60일 고점 대비 -6.4%",
+        "entryAction": "트리거 대기",
+        "entryTrigger": "종가가 MA20 48,972.5원 회복, 또는 5일선 48,780원 위에서 거래량 동반 양봉",
+        "invalidation": "60일 저점 36,600원 이탈",
+        "target": "MA60 46,120.83원 또는 60일 고점 대비 절반 되돌림",
         "riskNotes": [],
         "valuationBlock": false,
         "structural": {
@@ -9138,7 +9174,7 @@
           "gate": "PASS",
           "grade": "구조적 우상향 검증 강함",
           "label": "가격 기반 장기 추세 기준선",
-          "memo": "가격 기반 장기 추세 통과: 234.4%"
+          "memo": "가격 기반 장기 추세 통과: 215.7%"
         },
         "holderCost": {
           "signal": "NO_DATA",
@@ -9154,22 +9190,22 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 43695
-          },
-          {
-            "label": "현재",
-            "kind": "now",
-            "price": 48550
+            "price": 44235
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 48626
+            "price": 48728
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 48870
+            "price": 48973
+          },
+          {
+            "label": "현재",
+            "kind": "now",
+            "price": 49150
           },
           {
             "label": "1차 회수",
@@ -9449,9 +9485,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "WAIT_TRIGGER",
           "baseDecision": "WAIT_TRIGGER",
@@ -12897,6 +12933,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "WAIT_TRIGGER",
+          "to": "WAIT_TRIGGER",
+          "change": "WATCH",
+          "close": 49150,
+          "totalScore": 67,
+          "v10cScore": 67,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 96,
@@ -12914,12 +12965,12 @@
       "status": "ENTRY_LOST_SOFT",
       "statusLabel": "소프트 탈락",
       "action": "신규 매수 중단. MA20/5일선 회복 트리거까지 대기",
-      "reason": "완전 배제가 아니라 재진입 대기 | AVOID_NOW -> WAIT_TRIGGER | 체질 REVIEW 53점 | 평단 NO_DATA 0점 | MA20 상회, RSI 44.7, 60일 고점 대비 -32%",
+      "reason": "완전 배제가 아니라 재진입 대기 | 체질 REVIEW 53점 | 평단 NO_DATA 0점 | MA20 상회, RSI 44.7, 60일 고점 대비 -32%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "WAIT_TRIGGER",
         "baseDecision": "WAIT_TRIGGER",
@@ -13006,41 +13057,41 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
-        "decision": "AVOID_NOW",
-        "baseDecision": "AVOID_NOW",
-        "totalScore": 60,
-        "v10cScore": 60,
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
+        "decision": "WAIT_TRIGGER",
+        "baseDecision": "WAIT_TRIGGER",
+        "totalScore": 65,
+        "v10cScore": 65,
         "holderCostScore": 0,
-        "close": 155400,
+        "close": 155800,
         "entryRank": null,
         "returns": {
-          "d5": 6.5113,
-          "d20": 43.3579,
-          "d60": -26.3507
+          "d5": 1.8301,
+          "d20": 37.8761,
+          "d60": -24.5521
         },
         "technicals": {
-          "ma5": 148940,
-          "ma20": 141915,
-          "ma60": 153871.67,
-          "ma120": 177928.33,
-          "rsi14": 63.79,
+          "ma5": 155280,
+          "ma20": 150360,
+          "ma60": 150430,
+          "ma120": 175365.83,
+          "rsi14": 44.69,
           "high60": 229000,
           "low60": 105000,
-          "drawdown60Pct": -32.1397,
-          "reboundFromLow60Pct": 48,
+          "drawdown60Pct": -31.9651,
+          "reboundFromLow60Pct": 48.381,
           "aboveMa20": true,
           "aboveMa60": true,
-          "ma20SlopePct": 6.2516
+          "ma20SlopePct": 7.7347
         },
-        "technicalMemo": "MA20 상회, RSI 63.8, 60일 고점 대비 -32.1%",
-        "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 141,915원 회복과 RSI 35 이상 필요",
-        "invalidation": "추세 훼손 지속",
-        "target": "반등 확인 전 목표가 산정 보류",
+        "technicalMemo": "MA20 상회, RSI 44.7, 60일 고점 대비 -32%",
+        "entryAction": "체질 검증 대기",
+        "entryTrigger": "체질 점수 53점 REVIEW. 가격 기반 장기 추세 기준선 이후 우상향 검증 필요",
+        "invalidation": "장기 기준선 미통과 상태에서 MA20 150,360원 재이탈 또는 60일 저점 105,000원 이탈",
+        "target": "기술 반등은 가능하나 장기 보유 전환은 체질 점수 65점 이상 필요",
         "riskNotes": [],
         "valuationBlock": false,
         "structural": {
@@ -13064,32 +13115,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 139860
+            "price": 140220
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 146076
+            "price": 149608
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 149184
+            "price": 150360
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 155400
+            "price": 155800
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 167832
+            "price": 168264
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 178710
+            "price": 179170
           }
         ]
       },
@@ -13413,9 +13464,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "WAIT_TRIGGER",
           "baseDecision": "WAIT_TRIGGER",
@@ -16861,6 +16912,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "WAIT_TRIGGER",
+          "to": "WAIT_TRIGGER",
+          "change": "WATCH",
+          "close": 155800,
+          "totalScore": 65,
+          "v10cScore": 65,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 46,
@@ -16876,12 +16942,12 @@
       "status": "ENTRY_LOST_SOFT",
       "statusLabel": "소프트 탈락",
       "action": "신규 매수 중단. MA20/5일선 회복 트리거까지 대기",
-      "reason": "완전 배제가 아니라 재진입 대기 | AVOID_NOW -> WAIT_TRIGGER | 체질 REVIEW 59점 | 평단 NO_DATA 0점 | MA20 상회, RSI 46.6, 60일 고점 대비 -19.4%",
+      "reason": "완전 배제가 아니라 재진입 대기 | 체질 REVIEW 59점 | 평단 NO_DATA 0점 | MA20 상회, RSI 46.6, 60일 고점 대비 -19.4%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "WAIT_TRIGGER",
         "baseDecision": "WAIT_TRIGGER",
@@ -16968,51 +17034,49 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
-        "decision": "AVOID_NOW",
-        "baseDecision": "AVOID_NOW",
-        "totalScore": 44,
-        "v10cScore": 44,
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
+        "decision": "WAIT_TRIGGER",
+        "baseDecision": "WAIT_TRIGGER",
+        "totalScore": 65,
+        "v10cScore": 65,
         "holderCostScore": 0,
-        "close": 96900,
+        "close": 108300,
         "entryRank": null,
         "returns": {
-          "d5": -5.8309,
-          "d20": -3.3898,
-          "d60": -25.4615
+          "d5": 10.7362,
+          "d20": 8.8442,
+          "d60": -14.7244
         },
         "technicals": {
-          "ma5": 98820,
-          "ma20": 103340,
-          "ma60": 107908.33,
-          "ma120": 123648.33,
-          "rsi14": 32.43,
+          "ma5": 104300,
+          "ma20": 105190,
+          "ma60": 106416.67,
+          "ma120": 122248.33,
+          "rsi14": 46.57,
           "high60": 134300,
           "low60": 93100,
-          "drawdown60Pct": -27.8481,
-          "reboundFromLow60Pct": 4.0816,
-          "aboveMa20": false,
-          "aboveMa60": false,
-          "ma20SlopePct": -1.0627
+          "drawdown60Pct": -19.3596,
+          "reboundFromLow60Pct": 16.3265,
+          "aboveMa20": true,
+          "aboveMa60": true,
+          "ma20SlopePct": 1.623
         },
-        "technicalMemo": "MA20 하회, RSI 32.4, 60일 고점 대비 -27.8%",
-        "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 103,340원 회복과 RSI 35 이상 필요",
-        "invalidation": "추세 훼손 지속",
-        "target": "반등 확인 전 목표가 산정 보류",
-        "riskNotes": [
-          "MA20·MA60 동시 하회"
-        ],
+        "technicalMemo": "MA20 상회, RSI 46.6, 60일 고점 대비 -19.4%",
+        "entryAction": "체질 검증 대기",
+        "entryTrigger": "체질 점수 59점 REVIEW. 가격 기반 장기 추세 기준선 이후 우상향 검증 필요",
+        "invalidation": "장기 기준선 미통과 상태에서 MA20 105,190원 재이탈 또는 60일 저점 93,100원 이탈",
+        "target": "기술 반등은 가능하나 장기 보유 전환은 체질 점수 65점 이상 필요",
+        "riskNotes": [],
         "valuationBlock": false,
         "structural": {
-          "score": 44,
-          "gate": "BLOCK",
-          "grade": "장기 보유보다 이벤트·트레이딩 우선",
+          "score": 59,
+          "gate": "REVIEW",
+          "grade": "전환 스토리/가격 검증 부족",
           "label": "가격 기반 장기 추세 기준선",
-          "memo": "가격 기반 장기 추세 검증 대기: 점수 44"
+          "memo": "가격 기반 장기 추세 검증 대기: 점수 59"
         },
         "holderCost": {
           "signal": "NO_DATA",
@@ -17028,32 +17092,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 90307
-          },
-          {
-            "label": "현재",
-            "kind": "now",
-            "price": 96900
+            "price": 97470
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 102823
+            "price": 104664
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 103340
+            "price": 105190
+          },
+          {
+            "label": "현재",
+            "kind": "now",
+            "price": 108300
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 104652
+            "price": 116964
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 111435
+            "price": 124545
           }
         ]
       },
@@ -17383,9 +17447,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "WAIT_TRIGGER",
           "baseDecision": "WAIT_TRIGGER",
@@ -20831,6 +20895,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "WAIT_TRIGGER",
+          "to": "WAIT_TRIGGER",
+          "change": "WATCH",
+          "close": 108300,
+          "totalScore": 65,
+          "v10cScore": 65,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 26,
@@ -20849,9 +20928,9 @@
       "reason": "완전 배제가 아니라 재진입 대기 | 체질 REVIEW 53점 | 평단 NO_DATA 0점 | MA20 상회, RSI 43.8, 60일 고점 대비 -32.7%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "WAIT_TRIGGER",
         "baseDecision": "WAIT_TRIGGER",
@@ -20938,40 +21017,40 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "WAIT_TRIGGER",
         "baseDecision": "WAIT_TRIGGER",
-        "totalScore": 68,
-        "v10cScore": 68,
+        "totalScore": 65,
+        "v10cScore": 65,
         "holderCostScore": 0,
-        "close": 63000,
+        "close": 62600,
         "entryRank": null,
         "returns": {
-          "d5": 5.1753,
-          "d20": 19.7719,
-          "d60": -14.7497
+          "d5": -4.1348,
+          "d20": 22.7451,
+          "d60": -23.9368
         },
         "technicals": {
-          "ma5": 62940,
-          "ma20": 60037.5,
-          "ma60": 62693.33,
-          "ma120": 64586.67,
-          "rsi14": 57.62,
+          "ma5": 62780,
+          "ma20": 62285,
+          "ma60": 61480,
+          "ma120": 64189.17,
+          "rsi14": 43.75,
           "high60": 93000,
           "low60": 41250,
-          "drawdown60Pct": -32.2581,
-          "reboundFromLow60Pct": 52.7273,
+          "drawdown60Pct": -32.6882,
+          "reboundFromLow60Pct": 51.7576,
           "aboveMa20": true,
           "aboveMa60": true,
-          "ma20SlopePct": 3.206
+          "ma20SlopePct": 4.6499
         },
-        "technicalMemo": "MA20 상회, RSI 57.6, 60일 고점 대비 -32.3%",
+        "technicalMemo": "MA20 상회, RSI 43.8, 60일 고점 대비 -32.7%",
         "entryAction": "체질 검증 대기",
         "entryTrigger": "체질 점수 53점 REVIEW. 가격 기반 장기 추세 기준선 이후 우상향 검증 필요",
-        "invalidation": "장기 기준선 미통과 상태에서 MA20 60,037.5원 재이탈 또는 60일 저점 41,250원 이탈",
+        "invalidation": "장기 기준선 미통과 상태에서 MA20 62,285원 재이탈 또는 60일 저점 41,250원 이탈",
         "target": "기술 반등은 가능하나 장기 보유 전환은 체질 점수 65점 이상 필요",
         "riskNotes": [],
         "valuationBlock": false,
@@ -20996,32 +21075,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 56700
+            "price": 56340
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 59737
+            "price": 61974
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 60038
+            "price": 62285
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 63000
+            "price": 62600
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 68040
+            "price": 67608
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 72450
+            "price": 71990
           }
         ]
       },
@@ -21355,9 +21434,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "WAIT_TRIGGER",
           "baseDecision": "WAIT_TRIGGER",
@@ -24803,6 +24882,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "WAIT_TRIGGER",
+          "to": "WAIT_TRIGGER",
+          "change": "WATCH",
+          "close": 62600,
+          "totalScore": 65,
+          "v10cScore": 65,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 4,
@@ -24818,12 +24912,12 @@
       "status": "LOST_HARD",
       "statusLabel": "하드 탈락",
       "action": "완전 배제 후보. 손절/축소 후 재평가 쿨다운",
-      "reason": "신규 진입 금지/축소 우선 | AVOID_NOW -> WAIT_TRIGGER | 체질 BLOCK 38점 | 평단 NO_DATA 0점 | MA20 상회, RSI 50.6, 60일 고점 대비 -21.4%",
+      "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 38점 | 평단 NO_DATA 0점 | MA20 상회, RSI 50.6, 60일 고점 대비 -21.4%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "WAIT_TRIGGER",
         "baseDecision": "WAIT_TRIGGER",
@@ -24910,41 +25004,41 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
-        "decision": "AVOID_NOW",
-        "baseDecision": "AVOID_NOW",
-        "totalScore": 61,
-        "v10cScore": 61,
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
+        "decision": "WAIT_TRIGGER",
+        "baseDecision": "WAIT_TRIGGER",
+        "totalScore": 68,
+        "v10cScore": 68,
         "holderCostScore": 0,
-        "close": 554000,
+        "close": 551000,
         "entryRank": null,
         "returns": {
-          "d5": 5.9273,
-          "d20": 43.5233,
-          "d60": -23.2687
+          "d5": -1.6071,
+          "d20": 41.4634,
+          "d60": -19.7962
         },
         "technicals": {
-          "ma5": 532800,
-          "ma20": 493325,
-          "ma60": 500633.33,
-          "ma120": 639350,
-          "rsi14": 62.69,
-          "high60": 738000,
+          "ma5": 555800,
+          "ma20": 527925,
+          "ma60": 490916.67,
+          "ma120": 626191.67,
+          "rsi14": 50.64,
+          "high60": 701000,
           "low60": 346000,
-          "drawdown60Pct": -24.9322,
-          "reboundFromLow60Pct": 60.1156,
+          "drawdown60Pct": -21.398,
+          "reboundFromLow60Pct": 59.2486,
           "aboveMa20": true,
           "aboveMa60": true,
-          "ma20SlopePct": 7.5896
+          "ma20SlopePct": 8.8674
         },
-        "technicalMemo": "MA20 상회, RSI 62.7, 60일 고점 대비 -24.9%",
-        "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 493,325원 회복과 RSI 35 이상 필요",
-        "invalidation": "추세 훼손 지속",
-        "target": "반등 확인 전 목표가 산정 보류",
+        "technicalMemo": "MA20 상회, RSI 50.6, 60일 고점 대비 -21.4%",
+        "entryAction": "체질 검증 대기",
+        "entryTrigger": "체질 점수 38점 BLOCK. 가격 기반 장기 추세 기준선 이후 우상향 검증 필요",
+        "invalidation": "장기 기준선 미통과 상태에서 MA20 527,925원 재이탈 또는 60일 저점 346,000원 이탈",
+        "target": "기술 반등은 가능하나 장기 보유 전환은 체질 점수 65점 이상 필요",
         "riskNotes": [],
         "valuationBlock": false,
         "structural": {
@@ -24968,32 +25062,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 498600
+            "price": 495900
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 520760
+            "price": 525285
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 531840
+            "price": 528960
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 554000
+            "price": 551000
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 598320
+            "price": 595080
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 637100
+            "price": 633650
           }
         ]
       },
@@ -25263,9 +25357,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "WAIT_TRIGGER",
           "baseDecision": "WAIT_TRIGGER",
@@ -28711,6 +28805,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "WAIT_TRIGGER",
+          "to": "WAIT_TRIGGER",
+          "change": "WATCH",
+          "close": 551000,
+          "totalScore": 68,
+          "v10cScore": 68,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 14,
@@ -28731,9 +28840,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 40점 | 평단 NO_DATA 0점 | MA20 상회, RSI 41.6, 60일 고점 대비 -44.4%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -28820,51 +28929,49 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 32,
-        "v10cScore": 32,
+        "totalScore": 59,
+        "v10cScore": 59,
         "holderCostScore": 0,
-        "close": 391500,
+        "close": 429500,
         "entryRank": null,
         "returns": {
-          "d5": -6.0024,
-          "d20": 13.1503,
-          "d60": -46.5894
+          "d5": 8.4596,
+          "d20": 9.7063,
+          "d60": -36.931
         },
         "technicals": {
-          "ma5": 403400,
-          "ma20": 415800,
-          "ma60": 471058.33,
-          "ma120": 597737.5,
-          "rsi14": 38.15,
+          "ma5": 421800,
+          "ma20": 428275,
+          "ma60": 453383.33,
+          "ma120": 587308.33,
+          "rsi14": 41.64,
           "high60": 773000,
           "low60": 280000,
-          "drawdown60Pct": -49.3532,
-          "reboundFromLow60Pct": 39.8214,
-          "aboveMa20": false,
+          "drawdown60Pct": -44.4373,
+          "reboundFromLow60Pct": 53.3929,
+          "aboveMa20": true,
           "aboveMa60": false,
-          "ma20SlopePct": 3.0037
+          "ma20SlopePct": 3.5669
         },
-        "technicalMemo": "MA20 하회, RSI 38.2, 60일 고점 대비 -49.4%",
+        "technicalMemo": "MA20 상회, RSI 41.6, 60일 고점 대비 -44.4%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 415,800원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 428,275원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
-        "riskNotes": [
-          "MA20·MA60 동시 하회"
-        ],
+        "riskNotes": [],
         "valuationBlock": false,
         "structural": {
-          "score": 38,
+          "score": 40,
           "gate": "BLOCK",
           "grade": "장기 보유보다 이벤트·트레이딩 우선",
           "label": "가격 기반 장기 추세 기준선",
-          "memo": "가격 기반 장기 추세 검증 대기: 점수 38"
+          "memo": "가격 기반 장기 추세 검증 대기: 점수 40"
         },
         "holderCost": {
           "signal": "NO_DATA",
@@ -28880,32 +28987,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 352350
-          },
-          {
-            "label": "현재",
-            "kind": "now",
-            "price": 391500
+            "price": 386550
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 413721
+            "price": 426134
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 415800
+            "price": 428275
+          },
+          {
+            "label": "현재",
+            "kind": "now",
+            "price": 429500
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 422820
+            "price": 463860
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 450225
+            "price": 493925
           }
         ]
       },
@@ -29229,9 +29336,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -32677,6 +32784,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 429500,
+          "totalScore": 59,
+          "v10cScore": 59,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 33,
@@ -32695,9 +32817,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 PASS 85점 | 평단 NO_DATA 0점 | MA20 상회, RSI 62.2, 60일 고점 대비 -1.9%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -32784,39 +32906,39 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
         "totalScore": 58,
         "v10cScore": 58,
         "holderCostScore": 0,
-        "close": 173900,
+        "close": 176800,
         "entryRank": null,
         "returns": {
-          "d5": -0.8552,
-          "d20": 0.9286,
-          "d60": 26.1059
+          "d5": 1.0286,
+          "d20": 3.271,
+          "d60": 32.9323
         },
         "technicals": {
-          "ma5": 174400,
-          "ma20": 173210,
-          "ma60": 157920,
-          "ma120": 146860.83,
-          "rsi14": 60.18,
+          "ma5": 175400,
+          "ma20": 174125,
+          "ma60": 160608.33,
+          "ma120": 149219.17,
+          "rsi14": 62.18,
           "high60": 180300,
           "low60": 120100,
-          "drawdown60Pct": -3.5496,
-          "reboundFromLow60Pct": 44.796,
+          "drawdown60Pct": -1.9412,
+          "reboundFromLow60Pct": 47.2107,
           "aboveMa20": true,
           "aboveMa60": true,
-          "ma20SlopePct": 0.0664
+          "ma20SlopePct": 0.5747
         },
-        "technicalMemo": "MA20 상회, RSI 60.2, 60일 고점 대비 -3.5%",
+        "technicalMemo": "MA20 상회, RSI 62.2, 60일 고점 대비 -1.9%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 173,210원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 174,125원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
         "riskNotes": [],
@@ -32826,7 +32948,7 @@
           "gate": "PASS",
           "grade": "구조적 우상향 검증 강함",
           "label": "가격 기반 장기 추세 기준선",
-          "memo": "가격 기반 장기 추세 통과: 127.3%"
+          "memo": "가격 기반 장기 추세 통과: 123%"
         },
         "holderCost": {
           "signal": "NO_DATA",
@@ -32842,27 +32964,27 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 156510
+            "price": 159120
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 172344
+            "price": 173254
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 173210
-          },
-          {
-            "label": "현재",
-            "kind": "now",
-            "price": 173900
+            "price": 174125
           },
           {
             "label": "1차 회수",
             "kind": "trim",
             "price": 176694
+          },
+          {
+            "label": "현재",
+            "kind": "now",
+            "price": 176800
           },
           {
             "label": "2차 목표",
@@ -33137,9 +33259,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -36585,6 +36707,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 176800,
+          "totalScore": 58,
+          "v10cScore": 58,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 14,
@@ -36605,9 +36742,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 33점 | 평단 NO_DATA 0점 | MA20 하회, RSI 44, 60일 고점 대비 -14.7%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -36694,44 +36831,42 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 43,
-        "v10cScore": 43,
+        "totalScore": 57,
+        "v10cScore": 57,
         "holderCostScore": 0,
-        "close": 86500,
+        "close": 89800,
         "entryRank": null,
         "returns": {
-          "d5": -2.1493,
-          "d20": -11.0997,
-          "d60": 3.717
+          "d5": 2.3945,
+          "d20": -13.4875,
+          "d60": 7.1599
         },
         "technicals": {
-          "ma5": 90280,
-          "ma20": 93495,
-          "ma60": 84958.33,
-          "ma120": 80026.67,
-          "rsi14": 24.01,
+          "ma5": 89000,
+          "ma20": 92100,
+          "ma60": 85411.67,
+          "ma120": 80636.67,
+          "rsi14": 44,
           "high60": 105300,
           "low60": 69400,
-          "drawdown60Pct": -17.8538,
-          "reboundFromLow60Pct": 24.6398,
+          "drawdown60Pct": -14.7198,
+          "reboundFromLow60Pct": 29.3948,
           "aboveMa20": false,
           "aboveMa60": true,
-          "ma20SlopePct": 0.4728
+          "ma20SlopePct": -2.0577
         },
-        "technicalMemo": "MA20 하회, RSI 24, 60일 고점 대비 -17.9%",
+        "technicalMemo": "MA20 하회, RSI 44, 60일 고점 대비 -14.7%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 93,495원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 92,100원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
-        "riskNotes": [
-          "과매도 지속 가능성"
-        ],
+        "riskNotes": [],
         "valuationBlock": false,
         "structural": {
           "score": 33,
@@ -36754,32 +36889,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 77850
+            "price": 80820
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 86500
+            "price": 89800
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 93028
-          },
-          {
-            "label": "1차 회수",
-            "kind": "trim",
-            "price": 93420
+            "price": 91640
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 93495
+            "price": 92100
+          },
+          {
+            "label": "1차 회수",
+            "kind": "trim",
+            "price": 96984
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 99475
+            "price": 103270
           }
         ]
       },
@@ -37024,9 +37159,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -40472,6 +40607,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 89800,
+          "totalScore": 57,
+          "v10cScore": 57,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 2,
@@ -40491,9 +40641,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 10점 | 평단 NO_DATA 0점 | MA20 하회, RSI 49.9, 60일 고점 대비 -9.9%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -40580,39 +40730,39 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 50,
-        "v10cScore": 50,
+        "totalScore": 57,
+        "v10cScore": 57,
         "holderCostScore": 0,
-        "close": 170600,
+        "close": 176600,
         "entryRank": null,
         "returns": {
-          "d5": -3.3975,
-          "d20": -6.9793,
-          "d60": 4.4064
+          "d5": 1.8454,
+          "d20": -6.0138,
+          "d60": 10.9994
         },
         "technicals": {
-          "ma5": 180380,
-          "ma20": 179130,
-          "ma60": 168020,
-          "ma120": 177599.17,
-          "rsi14": 33.72,
+          "ma5": 174440,
+          "ma20": 179045,
+          "ma60": 169116.67,
+          "ma120": 177035.83,
+          "rsi14": 49.91,
           "high60": 196000,
           "low60": 136500,
-          "drawdown60Pct": -12.9592,
-          "reboundFromLow60Pct": 24.9817,
+          "drawdown60Pct": -9.898,
+          "reboundFromLow60Pct": 29.3773,
           "aboveMa20": false,
           "aboveMa60": true,
-          "ma20SlopePct": 1.1548
+          "ma20SlopePct": -0.4033
         },
-        "technicalMemo": "MA20 하회, RSI 33.7, 60일 고점 대비 -13%",
+        "technicalMemo": "MA20 하회, RSI 49.9, 60일 고점 대비 -9.9%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 179,130원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 179,045원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
         "riskNotes": [],
@@ -40638,27 +40788,27 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 153540
+            "price": 158940
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 170600
+            "price": 176600
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 178234
+            "price": 178150
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 179130
+            "price": 179045
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 184248
+            "price": 190728
           },
           {
             "label": "2차 목표",
@@ -40908,9 +41058,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -44356,6 +44506,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 176600,
+          "totalScore": 57,
+          "v10cScore": 57,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 2,
@@ -44375,9 +44540,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 REVIEW 53점 | 평단 NO_DATA 0점 | MA20 상회, RSI 70.7, 60일 고점 대비 -20.8%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -44464,39 +44629,39 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 61,
-        "v10cScore": 61,
+        "totalScore": 55,
+        "v10cScore": 55,
         "holderCostScore": 0,
-        "close": 67200,
+        "close": 71000,
         "entryRank": null,
         "returns": {
-          "d5": 1.6641,
-          "d20": 45.4545,
-          "d60": -12.9534
+          "d5": 7.5758,
+          "d20": 44.3089,
+          "d60": -1.5257
         },
         "technicals": {
-          "ma5": 67520,
-          "ma20": 61207.5,
-          "ma60": 64550.83,
-          "ma120": 67566.25,
-          "rsi14": 66.2,
+          "ma5": 70600,
+          "ma20": 66170,
+          "ma60": 64369.17,
+          "ma120": 67438.75,
+          "rsi14": 70.69,
           "high60": 89600,
           "low60": 43700,
-          "drawdown60Pct": -25,
-          "reboundFromLow60Pct": 53.7757,
+          "drawdown60Pct": -20.7589,
+          "reboundFromLow60Pct": 62.4714,
           "aboveMa20": true,
           "aboveMa60": true,
-          "ma20SlopePct": 8.0593
+          "ma20SlopePct": 9.9946
         },
-        "technicalMemo": "MA20 상회, RSI 66.2, 60일 고점 대비 -25%",
+        "technicalMemo": "MA20 상회, RSI 70.7, 60일 고점 대비 -20.8%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 61,207.5원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 66,170원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
         "riskNotes": [],
@@ -44522,32 +44687,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 60480
+            "price": 63900
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 63168
+            "price": 66740
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 64512
+            "price": 68160
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 67200
+            "price": 71000
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 72576
+            "price": 76680
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 77280
+            "price": 81650
           }
         ]
       },
@@ -44877,9 +45042,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -48325,6 +48490,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 71000,
+          "totalScore": 55,
+          "v10cScore": 55,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 3,
@@ -48343,9 +48523,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 45점 | 평단 NO_DATA 0점 | MA20 상회, RSI 51.4, 60일 고점 대비 -33.8%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -48432,44 +48612,42 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 48,
-        "v10cScore": 48,
+        "totalScore": 54,
+        "v10cScore": 54,
         "holderCostScore": 0,
-        "close": 631000,
+        "close": 735000,
         "entryRank": null,
         "returns": {
-          "d5": -10.6232,
-          "d20": 4.6434,
-          "d60": -41.2477
+          "d5": 15.0235,
+          "d20": 17.4121,
+          "d60": -27.9412
         },
         "technicals": {
-          "ma5": 660400,
-          "ma20": 675900,
-          "ma60": 761916.67,
-          "ma120": 900741.67,
-          "rsi14": 39.63,
+          "ma5": 707800,
+          "ma20": 699250,
+          "ma60": 741266.67,
+          "ma120": 890666.67,
+          "rsi14": 51.41,
           "high60": 1111000,
           "low60": 567000,
-          "drawdown60Pct": -43.2043,
-          "reboundFromLow60Pct": 11.2875,
-          "aboveMa20": false,
+          "drawdown60Pct": -33.8434,
+          "reboundFromLow60Pct": 29.6296,
+          "aboveMa20": true,
           "aboveMa60": false,
-          "ma20SlopePct": 1.2584
+          "ma20SlopePct": 3.6694
         },
-        "technicalMemo": "MA20 하회, RSI 39.6, 60일 고점 대비 -43.2%",
+        "technicalMemo": "MA20 상회, RSI 51.4, 60일 고점 대비 -33.8%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 675,900원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 699,250원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
-        "riskNotes": [
-          "MA20·MA60 동시 하회"
-        ],
+        "riskNotes": [],
         "valuationBlock": false,
         "structural": {
           "score": 45,
@@ -48492,32 +48670,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 567900
-          },
-          {
-            "label": "현재",
-            "kind": "now",
-            "price": 631000
+            "price": 661500
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 672521
+            "price": 695754
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 675900
+            "price": 699250
+          },
+          {
+            "label": "현재",
+            "kind": "now",
+            "price": 735000
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 681480
+            "price": 793800
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 725650
+            "price": 845250
           }
         ]
       },
@@ -48849,9 +49027,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -52297,6 +52475,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 735000,
+          "totalScore": 54,
+          "v10cScore": 54,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 23,
@@ -52315,9 +52508,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 38점 | 평단 NO_DATA 0점 | MA20 상회, RSI 76.1, 60일 고점 대비 -4.6%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -52404,39 +52597,39 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 57,
-        "v10cScore": 57,
+        "totalScore": 50,
+        "v10cScore": 50,
         "holderCostScore": 0,
-        "close": 19710,
+        "close": 20900,
         "entryRank": null,
         "returns": {
-          "d5": 0.0508,
-          "d20": 52.9092,
-          "d60": 17.5313
+          "d5": 5.3427,
+          "d20": 60.6457,
+          "d60": 19.5652
         },
         "technicals": {
-          "ma5": 19526,
-          "ma20": 17150.5,
-          "ma60": 16248.17,
-          "ma120": 16856,
-          "rsi14": 74.46,
-          "high60": 21500,
+          "ma5": 20572,
+          "ma20": 18719,
+          "ma60": 16491.67,
+          "ma120": 16942.75,
+          "rsi14": 76.05,
+          "high60": 21900,
           "low60": 12270,
-          "drawdown60Pct": -8.3256,
-          "reboundFromLow60Pct": 60.6357,
+          "drawdown60Pct": -4.5662,
+          "reboundFromLow60Pct": 70.3341,
           "aboveMa20": true,
           "aboveMa60": true,
-          "ma20SlopePct": 9.6579
+          "ma20SlopePct": 11.3596
         },
-        "technicalMemo": "MA20 상회, RSI 74.5, 60일 고점 대비 -8.3%",
+        "technicalMemo": "MA20 상회, RSI 76.1, 60일 고점 대비 -4.6%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 17,150.5원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 18,719원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
         "riskNotes": [],
@@ -52462,32 +52655,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 17739
+            "price": 18810
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 18527
+            "price": 19646
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 18922
+            "price": 20064
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 19710
+            "price": 20900
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 21070
+            "price": 21462
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 21500
+            "price": 21900
           }
         ]
       },
@@ -52732,9 +52925,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -56180,6 +56373,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 20900,
+          "totalScore": 50,
+          "v10cScore": 50,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 2,
@@ -56199,9 +56407,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 37점 | 평단 NO_DATA 0점 | MA20 상회, RSI 71.2, 60일 고점 대비 -43.7%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -56288,49 +56496,49 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 40,
-        "v10cScore": 40,
+        "totalScore": 48,
+        "v10cScore": 48,
         "holderCostScore": 0,
-        "close": 321000,
+        "close": 370000,
         "entryRank": null,
         "returns": {
-          "d5": -0.7728,
-          "d20": 20.904,
-          "d60": -38.8571
+          "d5": 13.3231,
+          "d20": 44.2495,
+          "d60": -37.1817
         },
         "technicals": {
-          "ma5": 320400,
-          "ma20": 305375,
-          "ma60": 369075,
-          "ma120": 498012.5,
-          "rsi14": 51.09,
+          "ma5": 342900,
+          "ma20": 322600,
+          "ma60": 354983.33,
+          "ma120": 478508.33,
+          "rsi14": 71.21,
           "high60": 657000,
           "low60": 249000,
-          "drawdown60Pct": -51.1416,
-          "reboundFromLow60Pct": 28.9157,
+          "drawdown60Pct": -43.6834,
+          "reboundFromLow60Pct": 48.5944,
           "aboveMa20": true,
-          "aboveMa60": false,
-          "ma20SlopePct": 3.6399
+          "aboveMa60": true,
+          "ma20SlopePct": 6.6094
         },
-        "technicalMemo": "MA20 상회, RSI 51.1, 60일 고점 대비 -51.1%",
+        "technicalMemo": "MA20 상회, RSI 71.2, 60일 고점 대비 -43.7%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 305,375원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 322,600원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
         "riskNotes": [],
         "valuationBlock": false,
         "structural": {
-          "score": 31,
+          "score": 37,
           "gate": "BLOCK",
           "grade": "장기 보유보다 이벤트·트레이딩 우선",
           "label": "가격 기반 장기 추세 기준선",
-          "memo": "가격 기반 장기 추세 검증 대기: 점수 31"
+          "memo": "가격 기반 장기 추세 검증 대기: 점수 37"
         },
         "holderCost": {
           "signal": "NO_DATA",
@@ -56346,32 +56554,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 288900
+            "price": 333000
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 303848
+            "price": 347800
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 305375
+            "price": 355200
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 321000
+            "price": 370000
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 346680
+            "price": 399600
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 369150
+            "price": 425500
           }
         ]
       },
@@ -56616,9 +56824,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -60064,6 +60272,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 370000,
+          "totalScore": 48,
+          "v10cScore": 48,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 2,
@@ -60083,9 +60306,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 REVIEW 65점 | 평단 NO_DATA 0점 | MA20 하회, RSI 33.3, 60일 고점 대비 -37% | 리스크: MA20·MA60 동시 하회",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -60174,39 +60397,39 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 43,
-        "v10cScore": 43,
+        "totalScore": 48,
+        "v10cScore": 48,
         "holderCostScore": 0,
-        "close": 236500,
+        "close": 226500,
         "entryRank": null,
         "returns": {
-          "d5": -4.829,
-          "d20": 14.5278,
-          "d60": -27.454
+          "d5": -6.405,
+          "d20": 11.5764,
+          "d60": -28.0952
         },
         "technicals": {
-          "ma5": 237900,
-          "ma20": 241765,
-          "ma60": 248468.33,
-          "ma120": 226630.17,
-          "rsi14": 47.88,
+          "ma5": 231300,
+          "ma20": 245800,
+          "ma60": 242876.67,
+          "ma120": 226735,
+          "rsi14": 33.33,
           "high60": 359500,
           "low60": 169800,
-          "drawdown60Pct": -34.2142,
-          "reboundFromLow60Pct": 39.2815,
+          "drawdown60Pct": -36.9958,
+          "reboundFromLow60Pct": 33.3922,
           "aboveMa20": false,
           "aboveMa60": false,
-          "ma20SlopePct": 2.5558
+          "ma20SlopePct": 2.3037
         },
-        "technicalMemo": "MA20 하회, RSI 47.9, 60일 고점 대비 -34.2%",
+        "technicalMemo": "MA20 하회, RSI 33.3, 60일 고점 대비 -37%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 241,765원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 245,800원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
         "riskNotes": [
@@ -60214,11 +60437,11 @@
         ],
         "valuationBlock": false,
         "structural": {
-          "score": 69,
+          "score": 65,
           "gate": "REVIEW",
           "grade": "체질 개선 인정, 진입가 관리 필요",
           "label": "가격 기반 장기 추세 기준선",
-          "memo": "가격 기반 장기 추세 검증 대기: 점수 69"
+          "memo": "가격 기반 장기 추세 검증 대기: 점수 65"
         },
         "holderCost": {
           "signal": "NO_DATA",
@@ -60234,32 +60457,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 212850
+            "price": 203850
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 236500
+            "price": 226500
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 240556
-          },
-          {
-            "label": "추가",
-            "kind": "add",
-            "price": 241765
+            "price": 244571
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 255420
+            "price": 244620
+          },
+          {
+            "label": "추가",
+            "kind": "add",
+            "price": 245800
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 271975
+            "price": 260475
           }
         ]
       },
@@ -60589,9 +60812,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -64039,6 +64262,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 226500,
+          "totalScore": 48,
+          "v10cScore": 48,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 18,
@@ -64057,9 +64295,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 21점 | 평단 NO_DATA 0점 | MA20 하회, RSI 47.9, 60일 고점 대비 -41.5% | 리스크: MA20·MA60 동시 하회",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -64148,49 +64386,51 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 56,
-        "v10cScore": 56,
+        "totalScore": 47,
+        "v10cScore": 47,
         "holderCostScore": 0,
-        "close": 54900,
+        "close": 52500,
         "entryRank": null,
         "returns": {
-          "d5": 7.0175,
-          "d20": 21.1921,
-          "d60": -22.017
+          "d5": -6.4171,
+          "d20": 11.465,
+          "d60": -29.2453
         },
         "technicals": {
-          "ma5": 53520,
-          "ma20": 51925,
-          "ma60": 59990,
-          "ma120": 64695.83,
-          "rsi14": 51.79,
+          "ma5": 53660,
+          "ma20": 53370,
+          "ma60": 58625,
+          "ma120": 63680,
+          "rsi14": 47.89,
           "high60": 89800,
           "low60": 43150,
-          "drawdown60Pct": -38.8641,
-          "reboundFromLow60Pct": 27.2306,
-          "aboveMa20": true,
+          "drawdown60Pct": -41.5367,
+          "reboundFromLow60Pct": 21.6686,
+          "aboveMa20": false,
           "aboveMa60": false,
-          "ma20SlopePct": 2.4364
+          "ma20SlopePct": 3.7419
         },
-        "technicalMemo": "MA20 상회, RSI 51.8, 60일 고점 대비 -38.9%",
+        "technicalMemo": "MA20 하회, RSI 47.9, 60일 고점 대비 -41.5%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 51,925원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 53,370원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
-        "riskNotes": [],
+        "riskNotes": [
+          "MA20·MA60 동시 하회"
+        ],
         "valuationBlock": false,
         "structural": {
-          "score": 23,
+          "score": 21,
           "gate": "BLOCK",
           "grade": "장기 보유보다 이벤트·트레이딩 우선",
           "label": "가격 기반 장기 추세 기준선",
-          "memo": "가격 기반 장기 추세 검증 대기: 점수 23"
+          "memo": "가격 기반 장기 추세 검증 대기: 점수 21"
         },
         "holderCost": {
           "signal": "NO_DATA",
@@ -64206,32 +64446,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 49410
-          },
-          {
-            "label": "축소",
-            "kind": "softStop",
-            "price": 51665
-          },
-          {
-            "label": "추가",
-            "kind": "add",
-            "price": 51925
+            "price": 47250
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 54900
+            "price": 52500
+          },
+          {
+            "label": "축소",
+            "kind": "softStop",
+            "price": 53103
+          },
+          {
+            "label": "추가",
+            "kind": "add",
+            "price": 53370
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 59292
+            "price": 56700
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 63135
+            "price": 60375
           }
         ]
       },
@@ -64495,9 +64735,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -67945,6 +68185,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 52500,
+          "totalScore": 47,
+          "v10cScore": 47,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 3,
@@ -67965,9 +68220,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 23점 | 평단 NO_DATA 0점 | MA20 하회, RSI 39.9, 60일 고점 대비 -37.5% | 리스크: MA20·MA60 동시 하회",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -68056,42 +68311,44 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 60,
-        "v10cScore": 60,
+        "totalScore": 46,
+        "v10cScore": 46,
         "holderCostScore": 0,
-        "close": 35300,
+        "close": 33650,
         "entryRank": null,
         "returns": {
-          "d5": 4.7478,
-          "d20": 10.4851,
-          "d60": -17.3302
+          "d5": -6.3978,
+          "d20": 5.9843,
+          "d60": -28.2516
         },
         "technicals": {
-          "ma5": 34800,
-          "ma20": 34822.5,
-          "ma60": 39044.17,
-          "ma120": 41087.92,
-          "rsi14": 43.78,
+          "ma5": 34460,
+          "ma20": 35310,
+          "ma60": 38300,
+          "ma120": 40347.08,
+          "rsi14": 39.9,
           "high60": 53800,
           "low60": 30500,
-          "drawdown60Pct": -34.3866,
-          "reboundFromLow60Pct": 15.7377,
-          "aboveMa20": true,
+          "drawdown60Pct": -37.4535,
+          "reboundFromLow60Pct": 10.3279,
+          "aboveMa20": false,
           "aboveMa60": false,
-          "ma20SlopePct": 0.6358
+          "ma20SlopePct": 1.8901
         },
-        "technicalMemo": "MA20 상회, RSI 43.8, 60일 고점 대비 -34.4%",
+        "technicalMemo": "MA20 하회, RSI 39.9, 60일 고점 대비 -37.5%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 34,822.5원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 35,310원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
-        "riskNotes": [],
+        "riskNotes": [
+          "MA20·MA60 동시 하회"
+        ],
         "valuationBlock": false,
         "structural": {
           "score": 23,
@@ -68114,32 +68371,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 31770
-          },
-          {
-            "label": "축소",
-            "kind": "softStop",
-            "price": 34648
-          },
-          {
-            "label": "추가",
-            "kind": "add",
-            "price": 34823
+            "price": 30285
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 35300
+            "price": 33650
+          },
+          {
+            "label": "축소",
+            "kind": "softStop",
+            "price": 35133
+          },
+          {
+            "label": "추가",
+            "kind": "add",
+            "price": 35310
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 38124
+            "price": 36342
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 40595
+            "price": 38698
           }
         ]
       },
@@ -68409,9 +68666,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -71859,6 +72116,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 33650,
+          "totalScore": 46,
+          "v10cScore": 46,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 15,
@@ -71879,9 +72151,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 REVIEW 55점 | 평단 NO_DATA 0점 | MA20 상회, RSI 58.8, 60일 고점 대비 -37.6%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -71968,39 +72240,39 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 62,
-        "v10cScore": 62,
+        "totalScore": 46,
+        "v10cScore": 46,
         "holderCostScore": 0,
-        "close": 68000,
+        "close": 73000,
         "entryRank": null,
         "returns": {
-          "d5": -0.2933,
-          "d20": 11.4754,
-          "d60": -43.5685
+          "d5": 5.9507,
+          "d20": 25.2144,
+          "d60": -35.0534
         },
         "technicals": {
-          "ma5": 69260,
-          "ma20": 66735,
-          "ma60": 80915,
-          "ma120": 113375.83,
-          "rsi14": 52.59,
-          "high60": 120000,
+          "ma5": 71200,
+          "ma20": 69520,
+          "ma60": 77991.67,
+          "ma120": 109796.67,
+          "rsi14": 58.82,
+          "high60": 116900,
           "low60": 56700,
-          "drawdown60Pct": -43.3333,
-          "reboundFromLow60Pct": 19.9295,
+          "drawdown60Pct": -37.5535,
+          "reboundFromLow60Pct": 28.7478,
           "aboveMa20": true,
           "aboveMa60": false,
-          "ma20SlopePct": 1.2363
+          "ma20SlopePct": 4.7225
         },
-        "technicalMemo": "MA20 상회, RSI 52.6, 60일 고점 대비 -43.3%",
+        "technicalMemo": "MA20 상회, RSI 58.8, 60일 고점 대비 -37.6%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 66,735원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 69,520원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
         "riskNotes": [],
@@ -72026,32 +72298,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 61200
+            "price": 65700
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 66401
+            "price": 69172
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 66735
+            "price": 69520
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 68000
+            "price": 73000
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 73440
+            "price": 78840
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 78200
+            "price": 83950
           }
         ]
       },
@@ -72321,9 +72593,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -75769,6 +76041,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 73000,
+          "totalScore": 46,
+          "v10cScore": 46,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 23,
@@ -75789,9 +76076,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 38점 | 평단 NO_DATA 0점 | MA20 상회, RSI 86.6, 60일 고점 대비 -5%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -75878,49 +76165,49 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 55,
-        "v10cScore": 55,
+        "totalScore": 45,
+        "v10cScore": 45,
         "holderCostScore": 0,
-        "close": 40950,
+        "close": 46050,
         "entryRank": null,
         "returns": {
-          "d5": 1.6129,
-          "d20": 30.622,
-          "d60": -13.6076
+          "d5": 10.9639,
+          "d20": 36.4444,
+          "d60": 0.1087
         },
         "technicals": {
-          "ma5": 40520,
-          "ma20": 37815,
-          "ma60": 38525.83,
-          "ma120": 43615.42,
-          "rsi14": 61.61,
-          "high60": 48250,
+          "ma5": 44460,
+          "ma20": 40347.5,
+          "ma60": 38485,
+          "ma120": 43524.17,
+          "rsi14": 86.61,
+          "high60": 48450,
           "low60": 29750,
-          "drawdown60Pct": -15.1295,
-          "reboundFromLow60Pct": 37.6471,
+          "drawdown60Pct": -4.9536,
+          "reboundFromLow60Pct": 54.7899,
           "aboveMa20": true,
           "aboveMa60": true,
-          "ma20SlopePct": 5.2463
+          "ma20SlopePct": 8.0688
         },
-        "technicalMemo": "MA20 상회, RSI 61.6, 60일 고점 대비 -15.1%",
+        "technicalMemo": "MA20 상회, RSI 86.6, 60일 고점 대비 -5%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 37,815원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 40,347.5원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
         "riskNotes": [],
         "valuationBlock": false,
         "structural": {
-          "score": 26,
+          "score": 38,
           "gate": "BLOCK",
           "grade": "장기 보유보다 이벤트·트레이딩 우선",
           "label": "전장 매출 비중 우위 기준연도",
-          "memo": "체질 기준선 미통과: 전장 매출 비중 우위 기준연도 점수 26"
+          "memo": "체질 기준선 미통과: 전장 매출 비중 우위 기준연도 점수 38"
         },
         "holderCost": {
           "signal": "NO_DATA",
@@ -75936,32 +76223,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 36855
-          },
-          {
-            "label": "추가",
-            "kind": "add",
-            "price": 37815
+            "price": 41445
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 38493
+            "price": 43287
+          },
+          {
+            "label": "추가",
+            "kind": "add",
+            "price": 44208
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 40950
+            "price": 46050
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 44226
+            "price": 47481
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 47093
+            "price": 48450
           }
         ]
       },
@@ -76231,9 +76518,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -79679,6 +79966,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 46050,
+          "totalScore": 45,
+          "v10cScore": 45,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 11,
@@ -79699,9 +80001,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 REVIEW 58점 | 평단 NO_DATA 0점 | MA20 상회, RSI 86, 60일 고점 대비 -1.2%",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -79788,49 +80090,49 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 48,
-        "v10cScore": 48,
+        "totalScore": 45,
+        "v10cScore": 45,
         "holderCostScore": 0,
-        "close": 415000,
+        "close": 461000,
         "entryRank": null,
         "returns": {
-          "d5": 8.9239,
-          "d20": 28.882,
-          "d60": 10.8144
+          "d5": 17.3028,
+          "d20": 38.8554,
+          "d60": 25.4422
         },
         "technicals": {
-          "ma5": 394200,
-          "ma20": 360975,
-          "ma60": 356100,
-          "ma120": 412116.67,
-          "rsi14": 68.13,
-          "high60": 422000,
+          "ma5": 442600,
+          "ma20": 383950,
+          "ma60": 361375,
+          "ma120": 410579.17,
+          "rsi14": 86.02,
+          "high60": 466500,
           "low60": 307000,
-          "drawdown60Pct": -1.6588,
-          "reboundFromLow60Pct": 35.1792,
+          "drawdown60Pct": -1.179,
+          "reboundFromLow60Pct": 50.1629,
           "aboveMa20": true,
           "aboveMa60": true,
-          "ma20SlopePct": 3.6019
+          "ma20SlopePct": 7.7528
         },
-        "technicalMemo": "MA20 상회, RSI 68.1, 60일 고점 대비 -1.7%",
+        "technicalMemo": "MA20 상회, RSI 86, 60일 고점 대비 -1.2%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 360,975원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 383,950원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
         "riskNotes": [],
         "valuationBlock": false,
         "structural": {
-          "score": 46,
-          "gate": "BLOCK",
-          "grade": "장기 보유보다 이벤트·트레이딩 우선",
+          "score": 58,
+          "gate": "REVIEW",
+          "grade": "전환 스토리/가격 검증 부족",
           "label": "가격 기반 장기 추세 기준선",
-          "memo": "가격 기반 장기 추세 검증 대기: 점수 46"
+          "memo": "가격 기반 장기 추세 검증 대기: 점수 58"
         },
         "holderCost": {
           "signal": "NO_DATA",
@@ -79846,32 +80148,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 373500
+            "price": 414900
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 390100
+            "price": 433340
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 398400
+            "price": 442560
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 413560
+            "price": 457170
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 415000
+            "price": 461000
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 422000
+            "price": 466500
           }
         ]
       },
@@ -80197,9 +80499,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -83645,6 +83947,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 461000,
+          "totalScore": 45,
+          "v10cScore": 45,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 8,
@@ -83663,9 +83980,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 21점 | 평단 NO_DATA 0점 | MA20 하회, RSI 48.9, 60일 고점 대비 -28.7% | 리스크: MA20·MA60 동시 하회",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -83754,42 +84071,44 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 57,
-        "v10cScore": 57,
+        "totalScore": 39,
+        "v10cScore": 39,
         "holderCostScore": 0,
-        "close": 15400,
+        "close": 15110,
         "entryRank": null,
         "returns": {
-          "d5": 1.9868,
-          "d20": 6.7221,
-          "d60": -18.862
+          "d5": -2.9544,
+          "d20": 9.6517,
+          "d60": -21.7098
         },
         "technicals": {
-          "ma5": 15518,
-          "ma20": 15128,
-          "ma60": 16596.5,
-          "ma120": 18022.67,
-          "rsi14": 49.5,
+          "ma5": 15264,
+          "ma20": 15364.5,
+          "ma60": 16338,
+          "ma120": 17814.92,
+          "rsi14": 48.87,
           "high60": 21200,
           "low60": 13400,
-          "drawdown60Pct": -27.3585,
-          "reboundFromLow60Pct": 14.9254,
-          "aboveMa20": true,
+          "drawdown60Pct": -28.7264,
+          "reboundFromLow60Pct": 12.7612,
+          "aboveMa20": false,
           "aboveMa60": false,
-          "ma20SlopePct": 0.7056
+          "ma20SlopePct": 1.89
         },
-        "technicalMemo": "MA20 상회, RSI 49.5, 60일 고점 대비 -27.4%",
+        "technicalMemo": "MA20 하회, RSI 48.9, 60일 고점 대비 -28.7%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 15,128원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 15,364.5원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
-        "riskNotes": [],
+        "riskNotes": [
+          "MA20·MA60 동시 하회"
+        ],
         "valuationBlock": false,
         "structural": {
           "score": 21,
@@ -83812,32 +84131,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 13860
-          },
-          {
-            "label": "축소",
-            "kind": "softStop",
-            "price": 15052
-          },
-          {
-            "label": "추가",
-            "kind": "add",
-            "price": 15128
+            "price": 13599
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 15400
+            "price": 15110
+          },
+          {
+            "label": "축소",
+            "kind": "softStop",
+            "price": 15288
+          },
+          {
+            "label": "추가",
+            "kind": "add",
+            "price": 15365
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 16632
+            "price": 16319
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 17710
+            "price": 17377
           }
         ]
       },
@@ -84107,9 +84426,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -87557,6 +87876,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 15110,
+          "totalScore": 39,
+          "v10cScore": 39,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 9,
@@ -87577,9 +87911,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 REVIEW 56점 | 평단 NO_DATA 0점 | MA20 하회, RSI 45.5, 60일 고점 대비 -38% | 리스크: MA20·MA60 동시 하회",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -87668,49 +88002,51 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 56,
-        "v10cScore": 56,
+        "totalScore": 39,
+        "v10cScore": 39,
         "holderCostScore": 0,
-        "close": 26100,
+        "close": 24700,
         "entryRank": null,
         "returns": {
-          "d5": 7.1869,
-          "d20": 23.1132,
-          "d60": -8.9005
+          "d5": -4.817,
+          "d20": 12.7854,
+          "d60": -19.8052
         },
         "technicals": {
-          "ma5": 25510,
-          "ma20": 24450,
-          "ma60": 27442.5,
-          "ma120": 27869.17,
-          "rsi14": 53.73,
+          "ma5": 25580,
+          "ma20": 25117.5,
+          "ma60": 27177.5,
+          "ma120": 27662.92,
+          "rsi14": 45.45,
           "high60": 39850,
           "low60": 19540,
-          "drawdown60Pct": -34.5044,
-          "reboundFromLow60Pct": 33.5722,
-          "aboveMa20": true,
+          "drawdown60Pct": -38.0176,
+          "reboundFromLow60Pct": 26.4074,
+          "aboveMa20": false,
           "aboveMa60": false,
-          "ma20SlopePct": 2.5265
+          "ma20SlopePct": 3.7699
         },
-        "technicalMemo": "MA20 상회, RSI 53.7, 60일 고점 대비 -34.5%",
+        "technicalMemo": "MA20 하회, RSI 45.5, 60일 고점 대비 -38%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 24,450원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 25,117.5원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
-        "riskNotes": [],
+        "riskNotes": [
+          "MA20·MA60 동시 하회"
+        ],
         "valuationBlock": false,
         "structural": {
-          "score": 63,
+          "score": 56,
           "gate": "REVIEW",
           "grade": "전환 스토리/가격 검증 부족",
           "label": "가격 기반 장기 추세 기준선",
-          "memo": "가격 기반 장기 추세 검증 대기: 점수 63"
+          "memo": "가격 기반 장기 추세 검증 대기: 점수 56"
         },
         "holderCost": {
           "signal": "NO_DATA",
@@ -87726,32 +88062,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 23490
-          },
-          {
-            "label": "추가",
-            "kind": "add",
-            "price": 24450
-          },
-          {
-            "label": "축소",
-            "kind": "softStop",
-            "price": 24534
+            "price": 22230
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 26100
+            "price": 24700
+          },
+          {
+            "label": "축소",
+            "kind": "softStop",
+            "price": 24992
+          },
+          {
+            "label": "추가",
+            "kind": "add",
+            "price": 25118
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 28188
+            "price": 26676
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 30015
+            "price": 28405
           }
         ]
       },
@@ -88021,9 +88357,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -91471,6 +91807,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 24700,
+          "totalScore": 39,
+          "v10cScore": 39,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 6,
@@ -91491,9 +91842,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 REVIEW 53점 | 평단 NO_DATA 0점 | MA20 하회, RSI 47.2, 60일 고점 대비 -47.5% | 리스크: MA20·MA60 동시 하회",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -91582,42 +91933,44 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 55,
-        "v10cScore": 55,
+        "totalScore": 38,
+        "v10cScore": 38,
         "holderCostScore": 0,
-        "close": 92000,
+        "close": 85100,
         "entryRank": null,
         "returns": {
-          "d5": 15.5779,
-          "d20": 15.2882,
-          "d60": -33.4779
+          "d5": -10.0423,
+          "d20": 11.9737,
+          "d60": -42.8091
         },
         "technicals": {
-          "ma5": 86500,
-          "ma20": 84025,
-          "ma60": 106356.67,
-          "ma120": 125090.83,
-          "rsi14": 55.69,
+          "ma5": 89700,
+          "ma20": 86180,
+          "ma60": 102866.67,
+          "ma120": 121615,
+          "rsi14": 47.23,
           "high60": 162000,
           "low60": 72500,
-          "drawdown60Pct": -43.2099,
-          "reboundFromLow60Pct": 26.8966,
-          "aboveMa20": true,
+          "drawdown60Pct": -47.4691,
+          "reboundFromLow60Pct": 17.3793,
+          "aboveMa20": false,
           "aboveMa60": false,
-          "ma20SlopePct": 0.4663
+          "ma20SlopePct": 3.3148
         },
-        "technicalMemo": "MA20 상회, RSI 55.7, 60일 고점 대비 -43.2%",
+        "technicalMemo": "MA20 하회, RSI 47.2, 60일 고점 대비 -47.5%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 84,025원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 86,180원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
-        "riskNotes": [],
+        "riskNotes": [
+          "MA20·MA60 동시 하회"
+        ],
         "valuationBlock": false,
         "structural": {
           "score": 53,
@@ -91640,32 +91993,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 82800
-          },
-          {
-            "label": "추가",
-            "kind": "add",
-            "price": 84025
-          },
-          {
-            "label": "축소",
-            "kind": "softStop",
-            "price": 86480
+            "price": 76590
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 92000
+            "price": 85100
+          },
+          {
+            "label": "축소",
+            "kind": "softStop",
+            "price": 85749
+          },
+          {
+            "label": "추가",
+            "kind": "add",
+            "price": 86180
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 99360
+            "price": 91908
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 105800
+            "price": 97865
           }
         ]
       },
@@ -91935,9 +92288,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -95385,6 +95738,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 85100,
+          "totalScore": 38,
+          "v10cScore": 38,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 60,
@@ -95405,9 +95773,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 46점 | 평단 NO_DATA 0점 | MA20 하회, RSI 45.3, 60일 고점 대비 -52.2% | 리스크: MA20·MA60 동시 하회",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -95496,49 +95864,51 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 50,
-        "v10cScore": 50,
+        "totalScore": 38,
+        "v10cScore": 38,
         "holderCostScore": 0,
-        "close": 75600,
+        "close": 69700,
         "entryRank": null,
         "returns": {
-          "d5": 9.8837,
-          "d20": 15.9509,
-          "d60": -42.246
+          "d5": -12.2166,
+          "d20": 8.062,
+          "d60": -46.8345
         },
         "technicals": {
-          "ma5": 72540,
-          "ma20": 70985,
-          "ma60": 90945,
-          "ma120": 102921.67,
-          "rsi14": 51.88,
+          "ma5": 72920,
+          "ma20": 72330,
+          "ma60": 87133.33,
+          "ma120": 99859.17,
+          "rsi14": 45.3,
           "high60": 145900,
           "low60": 61400,
-          "drawdown60Pct": -48.1837,
-          "reboundFromLow60Pct": 23.127,
-          "aboveMa20": true,
+          "drawdown60Pct": -52.2276,
+          "reboundFromLow60Pct": 13.5179,
+          "aboveMa20": false,
           "aboveMa60": false,
-          "ma20SlopePct": 0.7666
+          "ma20SlopePct": 2.6467
         },
-        "technicalMemo": "MA20 상회, RSI 51.9, 60일 고점 대비 -48.2%",
+        "technicalMemo": "MA20 하회, RSI 45.3, 60일 고점 대비 -52.2%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 70,985원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 72,330원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
-        "riskNotes": [],
+        "riskNotes": [
+          "MA20·MA60 동시 하회"
+        ],
         "valuationBlock": false,
         "structural": {
-          "score": 53,
-          "gate": "REVIEW",
-          "grade": "전환 스토리/가격 검증 부족",
+          "score": 46,
+          "gate": "BLOCK",
+          "grade": "장기 보유보다 이벤트·트레이딩 우선",
           "label": "가격 기반 장기 추세 기준선",
-          "memo": "가격 기반 장기 추세 검증 대기: 점수 53"
+          "memo": "가격 기반 장기 추세 검증 대기: 점수 46"
         },
         "holderCost": {
           "signal": "NO_DATA",
@@ -95554,32 +95924,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 68040
-          },
-          {
-            "label": "추가",
-            "kind": "add",
-            "price": 70985
-          },
-          {
-            "label": "축소",
-            "kind": "softStop",
-            "price": 71064
+            "price": 62730
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 75600
+            "price": 69700
+          },
+          {
+            "label": "축소",
+            "kind": "softStop",
+            "price": 71968
+          },
+          {
+            "label": "추가",
+            "kind": "add",
+            "price": 72330
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 81648
+            "price": 75276
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 86940
+            "price": 80155
           }
         ]
       },
@@ -95913,9 +96283,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -99363,6 +99733,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 69700,
+          "totalScore": 38,
+          "v10cScore": 38,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 13,
@@ -99381,9 +99766,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 REVIEW 53점 | 평단 NO_DATA 0점 | MA20 하회, RSI 39.4, 60일 고점 대비 -50.2% | 리스크: MA20·MA60 동시 하회",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -99472,42 +99857,44 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 52,
-        "v10cScore": 52,
+        "totalScore": 38,
+        "v10cScore": 38,
         "holderCostScore": 0,
-        "close": 151400,
+        "close": 141500,
         "entryRank": null,
         "returns": {
-          "d5": 6.7701,
-          "d20": 6.3202,
-          "d60": -27.3861
+          "d5": -9.6424,
+          "d20": 2.1661,
+          "d60": -36.689
         },
         "technicals": {
-          "ma5": 148880,
-          "ma20": 151345,
-          "ma60": 179186.67,
-          "ma120": 176851.67,
-          "rsi14": 40.83,
+          "ma5": 147000,
+          "ma20": 152675,
+          "ma60": 174838.33,
+          "ma120": 175171.67,
+          "rsi14": 39.37,
           "high60": 284000,
           "low60": 126100,
-          "drawdown60Pct": -46.6901,
-          "reboundFromLow60Pct": 20.0634,
-          "aboveMa20": true,
+          "drawdown60Pct": -50.1761,
+          "reboundFromLow60Pct": 12.2125,
+          "aboveMa20": false,
           "aboveMa60": false,
-          "ma20SlopePct": -0.3424
+          "ma20SlopePct": 1.1796
         },
-        "technicalMemo": "MA20 상회, RSI 40.8, 60일 고점 대비 -46.7%",
+        "technicalMemo": "MA20 하회, RSI 39.4, 60일 고점 대비 -50.2%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 151,345원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 152,675원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
-        "riskNotes": [],
+        "riskNotes": [
+          "MA20·MA60 동시 하회"
+        ],
         "valuationBlock": false,
         "structural": {
           "score": 53,
@@ -99530,32 +99917,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 136260
-          },
-          {
-            "label": "축소",
-            "kind": "softStop",
-            "price": 150588
-          },
-          {
-            "label": "추가",
-            "kind": "add",
-            "price": 151345
+            "price": 127350
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 151400
+            "price": 141500
+          },
+          {
+            "label": "축소",
+            "kind": "softStop",
+            "price": 151912
+          },
+          {
+            "label": "추가",
+            "kind": "add",
+            "price": 152675
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 163512
+            "price": 152820
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 174110
+            "price": 162725
           }
         ]
       },
@@ -99881,9 +100268,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -103331,6 +103718,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 141500,
+          "totalScore": 38,
+          "v10cScore": 38,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 13,
@@ -103349,9 +103751,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 10점 | 평단 NO_DATA 0점 | MA20 하회, RSI 39.3, 60일 고점 대비 -54.1% | 리스크: 변동성/재무 확인 필요 · MA20·MA60 동시 하회",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -103441,43 +103843,44 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 46,
-        "v10cScore": 46,
+        "totalScore": 35,
+        "v10cScore": 35,
         "holderCostScore": 0,
-        "close": 17230,
+        "close": 16180,
         "entryRank": null,
         "returns": {
-          "d5": 8.5696,
-          "d20": 3.4214,
-          "d60": -39.0088
+          "d5": -7.8063,
+          "d20": 10.3683,
+          "d60": -48.959
         },
         "technicals": {
-          "ma5": 16838,
-          "ma20": 16637,
-          "ma60": 22040,
-          "ma120": 25280.08,
-          "rsi14": 48.92,
+          "ma5": 16762,
+          "ma20": 16932,
+          "ma60": 21203.83,
+          "ma120": 24582.83,
+          "rsi14": 39.26,
           "high60": 35250,
           "low60": 14100,
-          "drawdown60Pct": -51.1206,
-          "reboundFromLow60Pct": 22.1986,
-          "aboveMa20": true,
+          "drawdown60Pct": -54.0993,
+          "reboundFromLow60Pct": 14.7518,
+          "aboveMa20": false,
           "aboveMa60": false,
-          "ma20SlopePct": -1.7974
+          "ma20SlopePct": 1.9478
         },
-        "technicalMemo": "MA20 상회, RSI 48.9, 60일 고점 대비 -51.1%",
+        "technicalMemo": "MA20 하회, RSI 39.3, 60일 고점 대비 -54.1%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 16,637원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 16,932원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
         "riskNotes": [
-          "변동성/재무 확인 필요"
+          "변동성/재무 확인 필요",
+          "MA20·MA60 동시 하회"
         ],
         "valuationBlock": false,
         "structural": {
@@ -103501,32 +103904,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 15507
-          },
-          {
-            "label": "축소",
-            "kind": "softStop",
-            "price": 16554
-          },
-          {
-            "label": "추가",
-            "kind": "add",
-            "price": 16637
+            "price": 14562
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 17230
+            "price": 16180
+          },
+          {
+            "label": "축소",
+            "kind": "softStop",
+            "price": 16847
+          },
+          {
+            "label": "추가",
+            "kind": "add",
+            "price": 16932
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 18608
+            "price": 17474
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 19815
+            "price": 18607
           }
         ]
       },
@@ -103808,9 +104211,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -107259,6 +107662,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 16180,
+          "totalScore": 35,
+          "v10cScore": 35,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 4,
@@ -107279,9 +107697,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 REVIEW 53점 | 평단 NO_DATA 0점 | MA20 하회, RSI 44.2, 60일 고점 대비 -48.1% | 리스크: MA20·MA60 동시 하회",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -107370,42 +107788,44 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 42,
-        "v10cScore": 42,
+        "totalScore": 33,
+        "v10cScore": 33,
         "holderCostScore": 0,
-        "close": 30450,
+        "close": 30600,
         "entryRank": null,
         "returns": {
-          "d5": 2.1812,
-          "d20": 2.8716,
-          "d60": -42.5472
+          "d5": -2.2364,
+          "d20": 8.7034,
+          "d60": -45.4545
         },
         "technicals": {
-          "ma5": 30330,
-          "ma20": 30155,
-          "ma60": 37535.83,
-          "ma120": 39598.42,
-          "rsi14": 43.2,
+          "ma5": 30450,
+          "ma20": 30812.5,
+          "ma60": 35879.17,
+          "ma120": 39846.67,
+          "rsi14": 44.23,
           "high60": 59000,
           "low60": 25250,
-          "drawdown60Pct": -48.3898,
-          "reboundFromLow60Pct": 20.5941,
-          "aboveMa20": true,
+          "drawdown60Pct": -48.1356,
+          "reboundFromLow60Pct": 21.1881,
+          "aboveMa20": false,
           "aboveMa60": false,
-          "ma20SlopePct": -1.6872
+          "ma20SlopePct": 2.3246
         },
-        "technicalMemo": "MA20 상회, RSI 43.2, 60일 고점 대비 -48.4%",
+        "technicalMemo": "MA20 하회, RSI 44.2, 60일 고점 대비 -48.1%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 30,155원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 30,812.5원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
-        "riskNotes": [],
+        "riskNotes": [
+          "MA20·MA60 동시 하회"
+        ],
         "valuationBlock": false,
         "structural": {
           "score": 53,
@@ -107428,32 +107848,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 27405
-          },
-          {
-            "label": "축소",
-            "kind": "softStop",
-            "price": 30004
-          },
-          {
-            "label": "추가",
-            "kind": "add",
-            "price": 30155
+            "price": 27540
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 30450
+            "price": 30600
+          },
+          {
+            "label": "축소",
+            "kind": "softStop",
+            "price": 30658
+          },
+          {
+            "label": "추가",
+            "kind": "add",
+            "price": 30813
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 32886
+            "price": 33048
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 35018
+            "price": 35190
           }
         ]
       },
@@ -107785,9 +108205,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -111235,6 +111655,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 30600,
+          "totalScore": 33,
+          "v10cScore": 33,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 37,
@@ -111253,9 +111688,9 @@
       "reason": "신규 진입 금지/축소 우선 | 체질 BLOCK 10점 | 평단 NO_DATA 0점 | MA20 하회, RSI 36.6, 60일 고점 대비 -46.8% | 리스크: MA20·MA60 동시 하회",
       "current": {
         "version": "v10",
-        "label": "V10 · 2026-12-24 · b8ee1f5",
-        "commit": "b8ee1f5",
-        "commitDate": "2026-12-27T15:02:11+09:00",
+        "label": "V10 · 2026-12-24 · b358de8",
+        "commit": "b358de8",
+        "commitDate": "2026-12-27T19:32:01+09:00",
         "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
@@ -111344,39 +111779,39 @@
       },
       "previousSameVersion": {
         "version": "v10",
-        "label": "V10 · 2026-12-18 · d68de17",
-        "commit": "d68de17",
-        "commitDate": "2026-12-20T07:32:01+09:00",
-        "latestDate": "2026-12-18",
+        "label": "V10 · 2026-12-24 · b8ee1f5",
+        "commit": "b8ee1f5",
+        "commitDate": "2026-12-27T15:02:11+09:00",
+        "latestDate": "2026-12-24",
         "decision": "AVOID_NOW",
         "baseDecision": "AVOID_NOW",
-        "totalScore": 47,
-        "v10cScore": 47,
+        "totalScore": 30,
+        "v10cScore": 30,
         "holderCostScore": 0,
-        "close": 240000,
+        "close": 231500,
         "entryRank": null,
         "returns": {
-          "d5": 3.0043,
-          "d20": 0.8403,
-          "d60": -30.131
+          "d5": -6.2753,
+          "d20": -5.123,
+          "d60": -40.2581
         },
         "technicals": {
-          "ma5": 238900,
-          "ma20": 248825,
-          "ma60": 299208.33,
-          "ma120": 305395.83,
-          "rsi14": 32.34,
+          "ma5": 234900,
+          "ma20": 247350,
+          "ma60": 290483.33,
+          "ma120": 301687.5,
+          "rsi14": 36.55,
           "high60": 435000,
           "low60": 221500,
-          "drawdown60Pct": -44.8276,
-          "reboundFromLow60Pct": 8.3521,
+          "drawdown60Pct": -46.7816,
+          "reboundFromLow60Pct": 4.5147,
           "aboveMa20": false,
           "aboveMa60": false,
-          "ma20SlopePct": -1.8442
+          "ma20SlopePct": -0.5528
         },
-        "technicalMemo": "MA20 하회, RSI 32.3, 60일 고점 대비 -44.8%",
+        "technicalMemo": "MA20 하회, RSI 36.6, 60일 고점 대비 -46.8%",
         "entryAction": "관망/제외",
-        "entryTrigger": "최소 MA20 248,825원 회복과 RSI 35 이상 필요",
+        "entryTrigger": "최소 MA20 247,350원 회복과 RSI 35 이상 필요",
         "invalidation": "추세 훼손 지속",
         "target": "반등 확인 전 목표가 산정 보류",
         "riskNotes": [
@@ -111404,32 +111839,32 @@
           {
             "label": "손절",
             "kind": "stop",
-            "price": 216000
+            "price": 214855
           },
           {
             "label": "현재",
             "kind": "now",
-            "price": 240000
+            "price": 231500
           },
           {
             "label": "축소",
             "kind": "softStop",
-            "price": 247581
+            "price": 246113
           },
           {
             "label": "추가",
             "kind": "add",
-            "price": 248825
+            "price": 247350
           },
           {
             "label": "1차 회수",
             "kind": "trim",
-            "price": 259200
+            "price": 250020
           },
           {
             "label": "2차 목표",
             "kind": "target",
-            "price": 276000
+            "price": 266225
           }
         ]
       },
@@ -111674,9 +112109,9 @@
         },
         "v10": {
           "version": "v10",
-          "label": "V10 · 2026-12-24 · b8ee1f5",
-          "commit": "b8ee1f5",
-          "commitDate": "2026-12-27T15:02:11+09:00",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "commit": "b358de8",
+          "commitDate": "2026-12-27T19:32:01+09:00",
           "latestDate": "2026-12-24",
           "decision": "AVOID_NOW",
           "baseDecision": "AVOID_NOW",
@@ -115124,6 +115559,21 @@
           "entryRank": null,
           "commitDate": "2026-12-27T15:02:11+09:00",
           "snapshotOrder": 223
+        },
+        {
+          "version": "v10",
+          "label": "V10 · 2026-12-24 · b358de8",
+          "latestDate": "2026-12-24",
+          "commit": "b358de8",
+          "from": "AVOID_NOW",
+          "to": "AVOID_NOW",
+          "change": "WATCH",
+          "close": 231500,
+          "totalScore": 30,
+          "v10cScore": 30,
+          "entryRank": null,
+          "commitDate": "2026-12-27T19:32:01+09:00",
+          "snapshotOrder": 224
         }
       ],
       "entryCount": 2,
